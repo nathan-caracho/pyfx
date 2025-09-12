@@ -1,0 +1,25 @@
+# Generated files
+/node_modules
+/target
+/src
+/build
+
+# Platform-specific
+*.so
+*.dylib
+*.dll
+
+# Lock files
+Cargo.lock
+package-lock.json
+yarn.lock
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
